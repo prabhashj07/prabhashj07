@@ -46,13 +46,22 @@
 - [**Computer Vision Full Course**](https://github.com/prabhashj07/Computer_Vision_Full_Course) and [**Generative AI Full Course**](https://github.com/prabhashj07/Generative_AI_Full_Course): free learning material
 - Currently working on fixes and model support for [LitGPT](https://github.com/Lightning-AI/litgpt/pulls/prabhashj07) and [TorchMetrics](https://github.com/Lightning-AI/torchmetrics/pulls/prabhashj07)
 
-### Tools I use
+### Skills
 
 | | |
 | --- | --- |
-| **AI and research** | Python, PyTorch, TensorFlow, OpenCV, LLMs, medical image segmentation |
-| **Platform** | Go, Kubernetes, Docker, Terraform, Ansible, Proxmox, Traefik, Redis, GitHub Actions, Linux |
-| **Security** | OpenID Connect and SSO, firewalls and VLANs, Rust / ink! smart contract review |
+| **AI and machine learning** | Artificial Intelligence, Machine Learning, Deep Learning, Large Language Models (LLM), Trustworthy AI, Data Science |
+| **Computer vision** | Computer Vision, Medical Imaging, Image Segmentation, Image Processing, OpenCV |
+| **AI frameworks and libraries** | PyTorch, TensorFlow, Keras, Scikit-learn, NumPy, Pandas, Matplotlib |
+| **Programming languages** | Python, Go, Rust, C, C++, Bash |
+| **Cloud and containers** | Kubernetes, Docker, Serverless Computing, Proxmox, Virtualization, Computing Infrastructure |
+| **DevOps** | Infrastructure as Code (IaC), Terraform, Ansible, CI/CD, GitHub Actions, Release Management, Git |
+| **Linux and networking** | Linux, Linux System Administration, Traefik, VLAN, Firewalls |
+| **Backend and data** | REST APIs, API Testing, LiteLLM, Redis, Valkey, MongoDB, Web Scraping |
+| **Identity and security** | Single Sign-On (SSO), OpenID Connect (OIDC), Threat Modeling |
+| **Blockchain security** | Smart Contract Auditing, Blockchain Security, ink!, Substrate, Bittensor |
+| **Design** | User Experience (UX), Figma |
+| **Leadership** | Research Leadership, Community Development |
 
 ### Work with me
 
