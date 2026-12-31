@@ -1,36 +1,37 @@
-# Hi 👋, I'm Prabhash Kumar Jha
-<img src="https://komarev.com/ghpvc/?username=prabhashj07&style=flat-square&color=blue" alt=""/>
+<h1 align="center">Prabhash Kumar Jha</h1>
 
-I'm a researcher with a strong focus on medical imaging, computer vision, generative AI, artificial intelligence, and machine learning. I am always eager to learn new machine learning algorithms and architectures, and to experiment with them on challenging datasets. I believe in the power of open-source software and actively contribute to machine learning libraries and frameworks.
+<p align="center">
+  <strong>Medical AI Researcher</strong> · <strong>Platform &amp; Infrastructure Engineer</strong> · <strong>Community Organizer</strong>
+</p>
 
-📫 How to reach me **[prabhashj07@gmail.com](mailto:prabhashj07@gmail.com)**
+<p align="center">
+  I work on medical AI that people can trust, and on the GPU platforms that run it.
+</p>
 
-### Connect with me:
+<p align="center">
+  <a href="https://aiventra.org"><img src="https://img.shields.io/badge/Aiventra_Labs-aiventra.org-000?style=flat-square" alt="Aiventra Labs" /></a>
+  <a href="https://www.linkedin.com/in/prabhash-kumar-jha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/prabhashj07"><img src="https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.kaggle.com/prabhashkumarjha"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://medium.com/@prabhashj07"><img src="https://img.shields.io/badge/Medium-000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+</p>
 
-[![Twitter](https://img.shields.io/twitter/follow/prabhashj07.svg?style=social)](https://twitter.com/prabhashj07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhash-kumar-jha-b2042023a/) [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=GitHub&logoColor=white)](https://github.com/prabhashj07) [![Kaggle](https://img.shields.io/badge/-Kaggle-20BEFF.svg?logo=Kaggle&logoColor=white)](https://www.kaggle.com/prabhashkumarjha) [![Medium](https://img.shields.io/badge/-Medium-000000.svg?logo=Medium&logoColor=white)](https://medium.com/@prabhashj07)
+### What I do
 
-### Languages and Tools:
+- 🔬 **Founder & Research Director at [Aiventra Labs](https://github.com/aiventra-labs)**, an independent lab working on trustworthy medical AI: medical imaging, medical language models, and AI for low-resource settings
+- ⚙️ **Platform & Infrastructure Engineer at AnK [Accelerated Komputing]**: GPU cloud and serverless, Kubernetes, infrastructure as code, networking and CI/CD
+- 🌏 **Community:** Lead Organizer of TensorFlow User Group Kathmandu, Organizer of CNCF Kathmandu, Co-organizer of PyData Kathmandu
 
-[![My Skills](https://img.shields.io/badge/tech-stack-0690fa.svg?style=flat&logo=git&logoColor=white&labelColor=100303&color=4A154B)](https://shields.io)
+### Open source
 
-<div align="left">
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/-Matplotlib-11557c?style=flat&logo=matplotlib&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/-Keras-D00000?style=flat&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/-Terraform-326CE5?style=flat&logo=Terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/-Ansible-326CE5?style=flat&logo=Ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" />
-</div>
+- [**NepaliKit**](https://github.com/prabhashj07/nepalikit): Python library for Nepali text processing (`pip install nepalikit`)
+- [**Computer Vision Full Course**](https://github.com/prabhashj07/Computer_Vision_Full_Course) and [**Generative AI Full Course**](https://github.com/prabhashj07/Generative_AI_Full_Course): free learning material
+- Currently working on fixes and model support for [LitGPT](https://github.com/Lightning-AI/litgpt/pulls/prabhashj07) and [TorchMetrics](https://github.com/Lightning-AI/torchmetrics/pulls/prabhashj07)
+
+### Tools I use
+
+| | |
+| --- | --- |
+| **AI and research** | Python, PyTorch, TensorFlow, OpenCV, LLMs, medical image segmentation |
+| **Platform** | Go, Kubernetes, Docker, Terraform, Ansible, Proxmox, Traefik, Redis, GitHub Actions, Linux |
+| **Security** | OpenID Connect and SSO, firewalls and VLANs, Rust / ink! smart contract review |
