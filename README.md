@@ -22,6 +22,10 @@
 - ⚙️ **Platform & Infrastructure Engineer at AnK [Accelerated Komputing]**: GPU cloud and serverless, Kubernetes, infrastructure as code, networking and CI/CD
 - 🌏 **Community:** Lead Organizer of TensorFlow User Group Kathmandu, Organizer of CNCF Kathmandu, Co-organizer of PyData Kathmandu
 
+### Publications
+
+- *LoRA-Enhanced PaliGemma for Efficient Visual Question Answering in Gastrointestinal Imaging*, with Firoj Paudel and Debesh Jha. MediaEval Medico 2025 ([results page](https://github.com/simula/MediaEval-Medico-2025/blob/main/competition_results.md), [code](https://github.com/prabhashj07/MedEval_Medico_2025))
+
 ### Open source
 
 - [**NepaliKit**](https://github.com/prabhashj07/nepalikit): Python library for Nepali text processing (`pip install nepalikit`)
