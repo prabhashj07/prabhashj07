@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://aiventra.org"><img src="https://img.shields.io/badge/Aiventra_Labs-aiventra.org-000?style=flat-square" alt="Aiventra Labs" /></a>
+  <a href="https://scholar.google.com/citations?user=j1UBIgMAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://www.linkedin.com/in/prabhash-kumar-jha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://twitter.com/prabhashj07"><img src="https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.kaggle.com/prabhashkumarjha"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
