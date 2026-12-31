@@ -44,6 +44,7 @@
 
 - [**NepaliKit**](https://github.com/prabhashj07/nepalikit): Python library for Nepali text processing (`pip install nepalikit`)
 - [**Computer Vision Full Course**](https://github.com/prabhashj07/Computer_Vision_Full_Course) and [**Generative AI Full Course**](https://github.com/prabhashj07/Generative_AI_Full_Course): free learning material
+- [**NLTK**](https://github.com/nltk/nltk/issues/3704): proposed a [security fix with tests](https://github.com/nltk/nltk/pull/3706) for a denial-of-service bug in the tweet tokenizer (solved in NLTK through a separate fix)
 - Currently working on fixes and model support for [LitGPT](https://github.com/Lightning-AI/litgpt/pulls/prabhashj07) and [TorchMetrics](https://github.com/Lightning-AI/torchmetrics/pulls/prabhashj07)
 
 ### Skills
