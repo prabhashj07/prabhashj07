@@ -24,7 +24,9 @@
 
 ### Publications
 
-- *LoRA-Enhanced PaliGemma for Efficient Visual Question Answering in Gastrointestinal Imaging*, with Firoj Paudel and Debesh Jha. MediaEval Medico 2025 ([results page](https://github.com/simula/MediaEval-Medico-2025/blob/main/competition_results.md), [code](https://github.com/prabhashj07/MedEval_Medico_2025))
+- **Training-Free Histopathology Classification via Confidence-Filtered DINOv2 Retrieval**<br>P. K. Jha, S. Kafley, D. Jha. DEMI Workshop, MICCAI 2026 ([paper](https://openreview.net/forum?id=cxQ7Er5Guc))
+- **From Tumor Segmentation to Clinical Prediction: A PET/CT Pipeline for Head and Neck Cancer**<br>P. K. Jha, R. Kunwar, S. Kafley, K. Tiwari, D. Jha. HECKTOR Challenge, MICCAI 2026 ([paper](https://openreview.net/forum?id=W1b55SX3gE))
+- **LoRA-Enhanced PaliGemma for Efficient Visual Question Answering in Gastrointestinal Imaging**<br>P. K. Jha, F. Paudel, D. Jha. MediaEval 2025 Workshop ([code](https://github.com/prabhashj07/MedEval_Medico_2025), [challenge results](https://github.com/simula/MediaEval-Medico-2025/blob/main/competition_results.md))
 
 ### Open source
 
